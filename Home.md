@@ -38,6 +38,7 @@ measurements <- read.csv("elektrownie.csv")
 ##Podsumowanie zbioru danych
 
 ####Rozmiar zbioru
+
 ```{r}
 dimensions <- dim(measurements)
 names(dimensions) <- c("wiersze", "kolumny")
